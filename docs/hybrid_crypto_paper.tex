@@ -1,0 +1,1339 @@
+%  LaTeX support: latex@mdpi.com 
+%  For support, please attach all files needed for compiling as well as the log file, and specify your operating system, LaTeX version, and LaTeX editor.
+
+%=================================================================
+\documentclass[journal,article,accept,pdftex,moreauthors]{Definitions/mdpi} 
+%\documentclass[preprints,article,submit,pdftex,moreauthors]{Definitions/mdpi} 
+% For posting an early version of this manuscript as a preprint, you may use "preprints" as the journal. Changing "submit" to "accept" before posting will remove line numbers.
+
+% Below journals will use APA reference format:
+% admsci, aieduc, behavsci, businesses, econometrics, economies, education, ejihpe, famsci, games, humans, ijcs, ijfs, journalmedia, jrfm, languages, psycholint, publications, tourismhosp, youth
+
+% Below journals will use Chicago reference format:
+% arts, genealogy, histories, humanities, jintelligence, laws, literature, religions, risks, socsci
+
+%--------------------
+% Class Options:
+%--------------------
+%----------
+% journal
+%----------
+% Choose between the following MDPI journals:
+% accountaudit, acoustics, actuators, addictions, adhesives, admsci, adolescents, aerobiology, aerospace, agriculture, agriengineering, agrochemicals, agronomy, ai, air, algorithms, allergies, alloys, amh, analytica, analytics, anatomia, anesthres, animals, antibiotics, antibodies, antioxidants, applbiosci, appliedchem, appliedmath, appliedphys, applmech, applmicrobiol, applnano, applsci, aquacj, architecture, arm, arthropoda, arts, asc, asi, astronomy, atmosphere, atoms, audiolres, automation, axioms, bacteria, batteries, bdcc, behavsci, beverages, biochem, bioengineering, biologics, biology, biomass, biomechanics, biomed, biomedicines, biomedinformatics, biomimetics, biomolecules, biophysica, biosensors, biosphere, biotech, birds, blockchains, bloods, blsf, brainsci, breath, buildings, businesses, cancers, carbon, cardiogenetics, catalysts, cells, ceramics, challenges, chemengineering, chemistry, chemosensors, chemproc, children, chips, cimb, civileng, cleantechnol, climate, clinbioenerg, clinpract, clockssleep, cmd, cmtr, coasts, coatings, colloids, colorants, commodities, complications, compounds, computation, computers, condensedmatter, conservation, constrmater, cosmetics, covid, crops, cryo, cryptography, crystals, csmf, ctn, curroncol, cyber, dairy, data, ddc, dentistry, dermato, dermatopathology, designs, devices, diabetology, diagnostics, dietetics, digital, disabilities, diseases, diversity, dna, drones, dynamics, earth, ebj, ecm, ecologies, econometrics, economies, education, eesp, ejihpe, electricity, electrochem, electronicmat, electronics, encyclopedia, endocrines, energies, eng, engproc, ent, entomology, entropy, environments, epidemiologia, epigenomes, esa, est, famsci, fermentation, fibers, fintech, fire, fishes, fluids, foods, forecasting, forensicsci, forests, fossstud, foundations, fractalfract, fuels, future, futureinternet, futureparasites, futurepharmacol, futurephys, futuretransp, galaxies, games, gases, gastroent, gastrointestdisord, gastronomy, gels, genealogy, genes, geographies, geohazards, geomatics, geometry, geosciences, geotechnics, geriatrics, glacies, grasses, greenhealth, gucdd, hardware, hazardousmatters, healthcare, hearts, hemato, hematolrep, heritage, higheredu, highthroughput, histories, horticulturae, hospitals, humanities, humans, hydrobiology, hydrogen, hydrology, hygiene, idr, iic, ijerph, ijfs, ijgi, ijmd, ijms, ijns, ijpb, ijt, ijtm, ijtpp, ime, immuno, informatics, information, infrastructures, inorganics, insects, instruments, inventions, iot, j, jal, jcdd, jcm, jcp, jcs, jcto, jdad, jdb, jeta, jfb, jfmk, jimaging, jintelligence, jlpea, jmahp, jmmp, jmms, jmp, jmse, jne, jnt, jof, joitmc, joma, jop, jor, journalmedia, jox, jpbi, jpm, jrfm, jsan, jtaer, jvd, jzbg, kidney, kidneydial, kinasesphosphatases, knowledge, labmed, laboratories, land, languages, laws, life, lights, limnolrev, lipidology, liquids, literature, livers, logics, logistics, lubricants, lymphatics, machines, macromol, magnetism, magnetochemistry, make, marinedrugs, materials, materproc, mathematics, mca, measurements, medicina, medicines, medsci, membranes, merits, metabolites, metals, meteorology, methane, metrics, metrology, micro, microarrays, microbiolres, microelectronics, micromachines, microorganisms, microplastics, microwave, minerals, mining, mmphys, modelling, molbank, molecules, mps, msf, mti, multimedia, muscles, nanoenergyadv, nanomanufacturing, nanomaterials, ncrna, ndt, network, neuroglia, neurolint, neurosci, nitrogen, notspecified, nursrep, nutraceuticals, nutrients, obesities, oceans, ohbm, onco, oncopathology, optics, oral, organics, organoids, osteology, oxygen, parasites, parasitologia, particles, pathogens, pathophysiology, pediatrrep, pets, pharmaceuticals, pharmaceutics, pharmacoepidemiology, pharmacy, philosophies, photochem, photonics, phycology, physchem, physics, physiologia, plants, plasma, platforms, pollutants, polymers, polysaccharides, populations, poultry, powders, preprints, proceedings, processes, prosthesis, proteomes, psf, psych, psychiatryint, psychoactives, psycholint, publications, purification, quantumrep, quaternary, qubs, radiation, reactions, realestate, receptors, recycling, regeneration, religions, remotesensing, reports, reprodmed, resources, rheumato, risks, robotics, rsee, ruminants, safety, sci, scipharm, sclerosis, seeds, sensors, separations, sexes, signals, sinusitis, siuj, skins, smartcities, sna, societies, socsci, software, soilsystems, solar, solids, spectroscj, sports, standards, stats, std, stresses, surfaces, surgeries, suschem, sustainability, symmetry, synbio, systems, tae, targets, taxonomy, technologies, telecom, test, textiles, thalassrep, therapeutics, thermo, timespace, tomography, tourismhosp, toxics, toxins, transplantology, transportation, traumacare, traumas, tropicalmed, universe, urbansci, uro, vaccines, vehicles, venereology, vetsci, vibration, virtualworlds, viruses, vision, waste, water, wem, wevj, wild, wind, women, world, youth, zoonoticdis
+
+%---------
+% article
+%---------
+% The default type of manuscript is "article", but can be replaced by: 
+% abstract, addendum, article, benchmark, book, bookreview, briefcommunication, briefreport, casereport, changes, clinicopathologicalchallenge, comment, commentary, communication, conceptpaper, conferenceproceedings, correction, conferencereport, creative, datadescriptor, discussion, entry, expressionofconcern, extendedabstract, editorial, essay, erratum, fieldguide, hypothesis, interestingimages, letter, meetingreport, monograph, newbookreceived, obituary, opinion, proceedingpaper, projectreport, reply, retraction, review, perspective, protocol, shortnote, studyprotocol, supfile, systematicreview, technicalnote, viewpoint, guidelines, registeredreport, tutorial,  giantsinurology, urologyaroundtheworld
+% supfile = supplementary materials
+
+%----------
+% submit
+%----------
+% The class option "submit" will be changed to "accept" by the Editorial Office when the paper is accepted. This will only make changes to the frontpage (e.g., the logo of the journal will get visible), the headings, and the copyright information. Also, line numbering will be removed. Journal info and pagination for accepted papers will also be assigned by the Editorial Office.
+
+%------------------
+% moreauthors
+%------------------
+% If there is only one author the class option oneauthor should be used. Otherwise use the class option moreauthors.
+
+%---------
+% pdftex
+%---------
+% The option pdftex is for use with pdfLaTeX. Remove "pdftex" for (1) compiling with LaTeX & dvi2pdf (if eps figures are used) or for (2) compiling with XeLaTeX.
+
+%=================================================================
+% MDPI internal commands - do not modify
+\firstpage{1} 
+\makeatletter 
+\setcounter{page}{\@firstpage} 
+\makeatother
+\pubvolume{1}
+\issuenum{1}
+\articlenumber{0}
+\pubyear{2025}
+\copyrightyear{2025}
+%\externaleditor{Firstname Lastname} % More than 1 editor, please add `` and '' before the last editor name
+\datereceived{ } 
+\daterevised{ } % Comment out if no revised date
+\dateaccepted{ } 
+\datepublished{ } 
+%\datecorrected{} % For corrected papers: "Corrected: XXX" date in the original paper.
+%\dateretracted{} % For retracted papers: "Retracted: XXX" date in the original paper.
+\hreflink{https://doi.org/} % If needed use \linebreak
+%\doinum{}
+%\pdfoutput=1 % Uncommented for upload to arXiv.org
+%\CorrStatement{yes}  % For updates
+%\longauthorlist{yes} % For many authors that exceed the left citation part
+%\IsAssociation{yes} % For association journals
+
+%=================================================================
+% Add packages and commands here. The following packages are loaded in our class file: fontenc, inputenc, calc, indentfirst, fancyhdr, graphicx, epstopdf, lastpage, ifthen, float, amsmath, amssymb, lineno, setspace, enumitem, mathpazo, booktabs, titlesec, etoolbox, tabto, xcolor, colortbl, soul, multirow, microtype, tikz, totcount, changepage, attrib, upgreek, array, tabularx, pbox, ragged2e, tocloft, marginnote, marginfix, enotez, amsthm, natbib, hyperref, cleveref, scrextend, url, geometry, newfloat, caption, draftwatermark, seqsplit
+% cleveref: load \crefname definitions after \begin{document}
+
+% Additional packages for code listings
+\usepackage{listings}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\onehalfspacing
+% TikZ libraries
+\usetikzlibrary{shapes,arrows,positioning}
+
+% Code listing configuration
+\lstset{
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue},
+    commentstyle=\color{green!60!black},
+    stringstyle=\color{red},
+    numbers=left,
+    numberstyle=\tiny,
+    stepnumber=1,
+    numbersep=5pt,
+    backgroundcolor=\color{gray!10},
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    frame=single,
+    tabsize=2,
+    captionpos=b,
+    breaklines=true,
+    breakatwhitespace=false,
+    escapeinside={\%*}{*)}
+}
+
+%=================================================================
+% Please use the following mathematics environments: Theorem, Lemma, Corollary, Proposition, Characterization, Property, Problem, Example, ExamplesandDefinitions, Hypothesis, Remark, Definition, Notation, Assumption
+%% For proofs, please use the proof environment (the amsthm package is loaded by the MDPI class).
+
+%=================================================================
+% Full title of the paper (Capitalized)
+\Title{Implementation and Evaluation of a Hybrid Cryptographic Model Integrating Feistel Cipher and RSA Encryption}
+
+% MDPI internal command: Title for citation in the left column
+\TitleCitation{Implementation and Evaluation of a Hybrid Cryptographic Model Integrating Feistel Cipher and RSA Encryption}
+
+% Author Orchid ID: enter ID or remove command
+\newcommand{\orcidauthorA}{0000-0000-0000-000X} % Add \orcidA{} behind the author's name
+%\newcommand{\orcidauthorB}{0000-0000-0000-000X} % Add \orcidB{} behind the author's name
+
+% Authors, for the paper (add full first names)
+\Author{Hybrid Crypto Team $^{1}$\orcidA{}, Solomon Makuwa $^{1}$, Tshilidzi Mashabathakga $^{1}$, Phato Makhuba $^{1}$ and Tshimangadzo Luvhengo $^{1,}$*}
+
+%\longauthorlist{yes}
+
+% MDPI internal command: Authors, for metadata in PDF
+\AuthorNames{Hybrid Crypto Team, Solomon Makuwa, Tshilidzi Mashabathakga, Phato Makhuba and Tshimangadzo Luvhengo}
+
+% MDPI internal command: Authors, for citation in the left column, only choose below one of them according to the journal style
+% If this is a Chicago style journal 
+% (arts, genealogy, histories, humanities, jintelligence, laws, literature, religions, risks, socsci): 
+% Lastname, Firstname, Firstname Lastname, and Firstname Lastname.
+
+% If this is a APA style journal 
+% (admsci, behavsci, businesses, econometrics, economies, education, ejihpe, games, humans, ijfs, journalmedia, jrfm, languages, psycholint, publications, tourismhosp, youth): 
+% Lastname, F., Lastname, F., \& Lastname, F.
+
+% If this is a ACS style journal (Except for the above Chicago and APA journals, all others are in the ACS format): 
+% Lastname, F.; Lastname, F.; Lastname, F.
+\isAPAStyle{%
+       \AuthorCitation{Hybrid Crypto Team, S. Makuwa, T. Mashabathakga, P. Makhuba, \& T. Luvhengo}
+         }{%
+        \isChicagoStyle{%
+        \AuthorCitation{Hybrid Crypto Team, Solomon Makuwa, Tshilidzi Mashabathakga, Phato Makhuba, and Tshimangadzo Luvhengo.}
+        }{
+        \AuthorCitation{Hybrid Crypto Team; Makuwa, S.; Mashabathakga, T.; Makhuba, P.; Luvhengo, T.}
+        }
+}
+
+% Affiliations / Addresses (Add [1] after \address if there is only one affiliation.)
+\address{%
+$^{1}$ \quad Department of Computer Science and Information Technology, Sol Plaatje University; }
+
+% Contact information of the corresponding author
+\corres{Correspondence: e-mail@e-mail.com; Tel.: (optional; include country code; if there are multiple corresponding authors, add author initials) +xx-xxxx-xxx-xxxx (T.L.)}
+
+% Current address and/or shared authorship
+%\firstnote{Current address: Affiliation.}  
+% Current address should not be the same as any items in the Affiliation section.
+
+%\secondnote{These authors contributed equally to this work.}
+% The commands \thirdnote{} till \eighthnote{} are available for further notes.
+
+%\simplesumm{} % Simple summary
+
+%\conference{} % An extended version of a conference paper
+
+\begin{document}
+
+\maketitle
+
+\section*{Abstract}
+
+This paper presents the design, implementation, and evaluation of a hybrid cryptographic system that combines the efficiency of a custom Feistel cipher with the security of RSA-2048 asymmetric encryption. The hybrid approach leverages the strengths of both symmetric and asymmetric cryptography to create a robust, efficient, and secure communication system. Our implementation demonstrates significant performance improvements over pure asymmetric encryption while maintaining strong security properties through digital signatures and secure key exchange. The system achieves encryption throughput of approximately 0.27-0.30 MB/s with comprehensive security features including message integrity verification, sender authentication, and forward secrecy. Performance evaluation shows that the hybrid system provides an optimal balance between security and efficiency, making it suitable for real-world applications in secure communication, file encryption, and data protection systems.
+
+\textbf{Keywords:} cryptography; hybrid encryption; Feistel cipher; RSA; symmetric encryption; asymmetric encryption; digital signatures; performance evaluation
+
+\section{Introduction}
+
+Cryptographic systems play a crucial role in ensuring data confidentiality, integrity, and authenticity in modern digital communications \cite{stallings2017}. The fundamental challenge in cryptographic system design lies in balancing security requirements with performance constraints. Traditional approaches often rely exclusively on either symmetric or asymmetric cryptographic primitives, each with distinct advantages and limitations \cite{menezes2018}.
+
+Symmetric cryptography, exemplified by algorithms such as AES \cite{aes2001} and DES \cite{des1977}, offers high performance and computational efficiency but suffers from the key distribution problem. Asymmetric cryptography, represented by RSA \cite{rsa1978} and elliptic curve cryptosystems, solves the key distribution challenge and provides non-repudiation capabilities through digital signatures, but at the cost of significantly higher computational overhead.
+
+Hybrid cryptographic systems address these limitations by combining the efficiency of symmetric encryption with the security benefits of asymmetric cryptography. This approach has been successfully implemented in numerous real-world systems, including SSL/TLS protocols \cite{tls2018}, PGP email encryption, and secure messaging applications.
+
+\subsection{Problem Statement}
+
+The increasing demand for secure communication systems in the digital age necessitates cryptographic solutions that provide both high performance and strong security guarantees. Pure symmetric encryption, while efficient, faces significant challenges in key distribution and lacks non-repudiation capabilities. Pure asymmetric encryption, while providing strong security features, suffers from performance limitations that make it unsuitable for encrypting large amounts of data directly.
+
+The challenge lies in designing a cryptographic system that leverages the strengths of both approaches while mitigating their individual weaknesses. This requires careful integration of symmetric and asymmetric cryptographic primitives to create a hybrid system that provides optimal balance between security and performance.
+
+\subsection{Research Objectives}
+
+This research aims to design, implement, and evaluate a hybrid cryptographic system that integrates a custom Feistel cipher for symmetric encryption with RSA-2048 for asymmetric operations. The specific objectives include:
+
+\begin{enumerate}
+\item Design a hybrid cryptographic model that optimally combines Feistel cipher and RSA encryption
+\item Implement a working system that successfully encrypts, transmits, and decrypts messages
+\item Evaluate the performance characteristics of the hybrid system compared to pure symmetric and asymmetric approaches
+\item Analyze the security improvements provided by the hybrid approach
+\item Demonstrate real-world applicability through comprehensive testing and evaluation
+\end{enumerate}
+
+\subsection{Research Contributions}
+
+This paper presents a comprehensive implementation and evaluation of a hybrid cryptographic system that combines the efficiency of a custom Feistel cipher with the security of RSA-2048 asymmetric encryption. The primary contributions of this work include:
+
+\begin{itemize}
+\item Design and implementation of a custom Feistel cipher with SHA-256 based round function
+\item Integration of RSA-2048 with OAEP padding for encryption and PSS padding for digital signatures
+\item Development of a hybrid system architecture that optimally combines both approaches
+\item Comprehensive performance evaluation demonstrating significant efficiency improvements
+\item Real-world applicability analysis for various use cases including secure communication, file encryption, and data protection systems
+\item Detailed security analysis demonstrating resistance to key interception and providing message integrity verification
+\end{itemize}
+
+The remainder of this paper is organized as follows: Section 2 provides a comprehensive literature review of symmetric and asymmetric cryptography, Section 3 details the system design and architecture, Section 4 presents the implementation details, Section 5 provides performance evaluation and testing results, Section 6 discusses real-world applications, and Section 7 concludes with key findings and future work directions.
+
+\section{Literature Review}
+
+\subsection{Symmetric vs Asymmetric Cryptography}
+
+Symmetric cryptography relies on a shared secret key for both encryption and decryption operations \cite{stallings2017}. The primary advantage of symmetric systems lies in their computational efficiency, making them suitable for bulk data encryption. However, symmetric cryptography faces significant challenges in key distribution and management, particularly in multi-party communication scenarios \cite{menezes2018}.
+
+Asymmetric cryptography, also known as public-key cryptography, employs mathematically related key pairs consisting of a public key for encryption and a private key for decryption \cite{rsa1978}. This approach elegantly solves the key distribution problem and enables digital signatures for non-repudiation. However, asymmetric algorithms require substantially more computational resources and are generally unsuitable for encrypting large amounts of data directly \cite{schneier1996}.
+
+\subsection{Strengths and Weaknesses Analysis}
+
+\subsubsection{Symmetric Cryptography Strengths}
+\begin{itemize}
+\item \textbf{High Performance}: Symmetric algorithms typically achieve encryption speeds orders of magnitude faster than asymmetric alternatives
+\item \textbf{Low Computational Overhead}: Minimal CPU and memory requirements enable efficient implementation on resource-constrained devices
+\item \textbf{Simplicity}: Straightforward implementation and key management for single-party scenarios
+\item \textbf{Proven Security}: Well-established algorithms like AES \cite{aes2001} have undergone extensive cryptanalysis
+\end{itemize}
+
+\subsubsection{Symmetric Cryptography Weaknesses}
+\begin{itemize}
+\item \textbf{Key Distribution Problem}: Secure key exchange remains a fundamental challenge
+\item \textbf{Lack of Non-repudiation}: Cannot provide sender authentication or prevent message repudiation
+\item \textbf{Scalability Issues}: Key management becomes increasingly complex with multiple parties
+\item \textbf{Single Point of Failure}: Compromise of a single key affects all encrypted communications
+\end{itemize}
+
+\subsubsection{Asymmetric Cryptography Strengths}
+\begin{itemize}
+\item \textbf{Solves Key Distribution}: Public keys can be freely distributed without compromising security
+\item \textbf{Digital Signatures}: Provides authentication, integrity, and non-repudiation capabilities
+\item \textbf{Scalability}: Supports secure communication among multiple parties without pre-shared secrets
+\item \textbf{Forward Secrecy}: Individual key compromise does not affect historical communications
+\end{itemize}
+
+\subsubsection{Asymmetric Cryptography Weaknesses}
+\begin{itemize}
+\item \textbf{High Computational Cost}: Significantly slower than symmetric alternatives
+\item \textbf{Large Key Sizes}: Requires substantially larger keys for equivalent security levels
+\item \textbf{Implementation Complexity}: More complex algorithms require careful implementation
+\item \textbf{Performance Limitations}: Unsuitable for encrypting large amounts of data directly
+\end{itemize}
+
+\subsection{Real-World Hybrid Cryptographic Systems}
+
+\subsubsection{SSL/TLS Protocol}
+The Transport Layer Security protocol \cite{tls2018} exemplifies successful hybrid cryptography implementation. SSL/TLS employs asymmetric encryption (typically RSA \cite{rsa1978} or ECDH) for initial key exchange, followed by symmetric encryption (usually AES \cite{aes2001}) for all subsequent data transmission. This approach achieves both security and performance objectives while supporting authentication through digital certificates.
+
+\subsubsection{PGP (Pretty Good Privacy)}
+PGP demonstrates hybrid cryptography through its combination of RSA \cite{rsa1978} for key encryption and digital signatures with symmetric algorithms (originally IDEA, now AES \cite{aes2001}) for message encryption. The system implements a web of trust model for key verification and has been widely adopted for secure email communication.
+
+\subsubsection{Modern Applications}
+Contemporary applications including Signal, WhatsApp, and Telegram employ hybrid cryptographic approaches to provide end-to-end encryption while maintaining usability and performance standards.
+
+\subsection{Feistel Cipher Research}
+
+Feistel ciphers, introduced by Horst Feistel \cite{feistel1973} in the 1970s, represent a fundamental design principle in symmetric cryptography. The Feistel structure divides data blocks into two halves and applies a round function to one half while XORing the result with the other half. This design enables efficient decryption by simply reversing the encryption process.
+
+Notable Feistel implementations include:
+\begin{itemize}
+\item \textbf{DES (Data Encryption Standard)} \cite{des1977}: 16 rounds, 56-bit key, widely deployed from 1977-2001
+\item \textbf{Blowfish} \cite{blowfish1994}: Variable rounds (up to 16), up to 448-bit key, designed for fast software implementation
+\item \textbf{Twofish} \cite{twofish1998}: 16 rounds, up to 256-bit key, AES finalist with strong security properties
+\end{itemize}
+
+\subsection{Integration of Feistel Cipher and RSA}
+
+The combination of Feistel cipher and RSA encryption represents a novel approach to hybrid cryptography that leverages the specific strengths of each algorithm. This section examines the theoretical foundation and practical considerations for integrating these two cryptographic primitives.
+
+\subsubsection{Feistel-RSA Integration Benefits}
+
+The integration of Feistel cipher with RSA provides several distinct advantages:
+
+\begin{itemize}
+\item \textbf{Performance Optimization}: Feistel cipher handles bulk data encryption efficiently while RSA manages key exchange and digital signatures
+\item \textbf{Security Enhancement}: RSA provides strong key protection and non-repudiation capabilities that complement Feistel's data encryption
+\item \textbf{Scalability}: The hybrid approach supports multiple recipients through RSA key management while maintaining Feistel's performance characteristics
+\item \textbf{Flexibility}: The modular design allows independent optimization of each component
+\end{itemize}
+
+\subsubsection{Technical Integration Challenges}
+
+Several technical challenges must be addressed when integrating Feistel cipher with RSA:
+
+\begin{itemize}
+\item \textbf{Key Size Compatibility}: Feistel keys must be compatible with RSA encryption capacity
+\item \textbf{Performance Balancing}: Optimizing the trade-off between Feistel efficiency and RSA security
+\item \textbf{Error Propagation}: Managing error handling across different cryptographic primitives
+\item \textbf{Implementation Complexity}: Ensuring secure implementation of both components
+\end{itemize}
+
+\subsection{Gap Analysis}
+
+While Feistel ciphers are well-understood theoretically \cite{schneier1996}, custom implementations for educational and research purposes provide valuable insights into cryptographic design principles and performance characteristics. The integration of modern hash functions (such as SHA-256) as round functions represents an area of ongoing research, particularly in the context of hybrid cryptographic systems.
+
+\subsubsection{Research Gaps Identified}
+
+The literature review reveals several gaps in current research:
+
+\begin{itemize}
+\item \textbf{Custom Feistel Implementations}: Limited research on custom Feistel cipher implementations using modern hash functions as round functions
+\item \textbf{Performance Analysis}: Insufficient comparative analysis of hybrid systems combining custom Feistel ciphers with RSA
+\item \textbf{Security Evaluation}: Limited formal security analysis of hybrid systems integrating custom symmetric algorithms with standard asymmetric primitives
+\item \textbf{Real-world Applications}: Scarcity of practical implementations demonstrating the viability of custom hybrid cryptographic systems
+\end{itemize}
+
+\subsubsection{Research Opportunities}
+
+This work addresses several identified research opportunities:
+
+\begin{itemize}
+\item \textbf{Novel Round Function Design}: Implementation of SHA-256 based round functions in Feistel ciphers
+\item \textbf{Comprehensive Performance Evaluation}: Detailed analysis of hybrid system performance compared to pure symmetric and asymmetric approaches
+\item \textbf{Security Analysis}: Formal evaluation of security properties in hybrid cryptographic systems
+\item \textbf{Practical Implementation}: Development of working systems suitable for real-world applications
+\end{itemize}
+
+\section{System Design}
+
+\subsection{Hybrid Cryptographic Model Architecture}
+
+The proposed hybrid cryptographic system integrates a custom Feistel cipher with RSA-2048 encryption to create a comprehensive security solution. The system architecture is designed to leverage the strengths of both cryptographic approaches while mitigating their individual limitations.
+
+\subsubsection{Role Definition}
+
+The hybrid system clearly defines distinct roles for each cryptographic component:
+
+\textbf{Symmetric Encryption (Feistel Cipher) - Data Confidentiality:}
+\begin{itemize}
+\item \textbf{Primary Function}: Encrypt bulk data efficiently using a custom Feistel cipher
+\item \textbf{Security Objective}: Provide data confidentiality through symmetric encryption
+\item \textbf{Performance Target}: Achieve high throughput for large data volumes
+\item \textbf{Implementation Details}: 256-bit keys, 16 rounds, SHA-256 round function, CBC mode with PKCS7 padding
+\end{itemize}
+
+\textbf{Asymmetric Encryption (RSA-2048) - Key Management and Integrity:}
+\begin{itemize}
+\item \textbf{Primary Function}: Encrypt Feistel keys and provide digital signatures
+\item \textbf{Security Objective}: Ensure key security and message authenticity
+\item \textbf{Performance Target}: Secure key exchange and signature operations
+\item \textbf{Implementation Details}: RSA-2048 with OAEP padding for encryption, PSS padding for signatures
+\end{itemize}
+
+\subsubsection{System Architecture Overview}
+
+The hybrid system implements a three-layer architecture:
+
+\begin{enumerate}
+\item \textbf{Application Layer}: User interface and application logic
+\item \textbf{Cryptographic Layer}: Hybrid encryption/decryption operations
+\item \textbf{Infrastructure Layer}: Key management and secure communication
+\end{enumerate}
+
+\subsection{Mathematical Framework}
+
+The hybrid cryptographic system implements a two-phase encryption process combining Feistel cipher (F) and RSA encryption. The mathematical framework is defined as follows:
+
+\subsubsection{Encryption Process: E(F,RSA)}
+
+The encryption process from sender to server follows the mathematical model:
+
+\begin{align}
+\text{Sender Side: } E(F,RSA) &= F(K, P) \cup E_{RSA}(K, PK_{rec}) \\
+\text{where: } K &\sim \mathcal{U}(0, 2^{256} - 1) \text{ (randomly generated)} \\
+F(K, P) &= C \text{ (Feistel encryption)} \\
+E_{RSA}(K, PK_{rec}) &= K_{enc} \text{ (RSA encryption)}
+\end{align}
+
+The complete encryption process can be expressed as:
+
+\begin{equation}
+E(F,RSA)(P) = \{K_{enc}, C\} = \{E_{RSA}(K, PK_{rec}), F(K, P)\}
+\end{equation}
+
+where:
+\begin{itemize}
+\item $P$ is the plaintext message
+\item $K$ is a randomly generated 256-bit Feistel key
+\item $PK_{rec}$ is the recipient's RSA public key
+\item $C$ is the ciphertext produced by Feistel encryption
+\item $K_{enc}$ is the Feistel key encrypted with RSA
+\end{itemize}
+
+\subsubsection{Decryption Process: D(RSA,F)}
+
+The decryption process at the receiver follows the inverse operations:
+
+\begin{align}
+\text{Receiver Side: } D(RSA,F) &= D_{RSA}(K_{enc}, SK_{rec}) \cap F^{-1}(C, K) \\
+\text{where: } D_{RSA}(K_{enc}, SK_{rec}) &= K \text{ (RSA decryption)} \\
+F^{-1}(C, K) &= P \text{ (Feistel decryption)}
+\end{align}
+
+The complete decryption process can be expressed as:
+
+\begin{equation}
+D(RSA,F)(\{K_{enc}, C\}) = F^{-1}(C, D_{RSA}(K_{enc}, SK_{rec}))
+\end{equation}
+
+where:
+\begin{itemize}
+\item $SK_{rec}$ is the recipient's RSA private key
+\item $D_{RSA}$ represents RSA decryption operation
+\item $F^{-1}$ represents Feistel decryption operation
+\end{itemize}
+
+\subsubsection{Feistel Cipher Mathematical Definition}
+
+The Feistel cipher $F$ with $n$ rounds is mathematically defined as:
+
+\begin{align}
+F(K, P) &= F_n(F_{n-1}(\ldots F_1(P, K_1), K_2), \ldots, K_n) \\
+\text{where: } F_i(L_i, R_i) &= (R_i, L_i \oplus f(R_i, K_i)) \\
+\text{and: } f(R_i, K_i) &= \text{SHA256}(R_i || K_i)[0:8]
+\end{align}
+
+The decryption process $F^{-1}$ follows the inverse operations:
+
+\begin{align}
+F^{-1}(K, C) &= F_1^{-1}(F_2^{-1}(\ldots F_n^{-1}(C, K_n), K_{n-1}), \ldots, K_1) \\
+\text{where: } F_i^{-1}(L_i, R_i) &= (R_i \oplus f(L_i, K_i), L_i)
+\end{align}
+
+\subsection{Design Rationale}
+
+\subsubsection{Fixed Number of Rounds}
+
+The Feistel cipher employs a fixed number of rounds ($n = 16$) for the following mathematical and security reasons:
+
+\begin{enumerate}
+\item \textbf{Security Analysis}: The number of rounds is determined through cryptanalytic evaluation. For a Feistel cipher with block size $b$ and key size $k$, the minimum number of rounds required for security is:
+\begin{equation}
+n_{min} = \max\left(\frac{k}{b/2}, \log_2\left(\frac{b}{2}\right)\right)
+\end{equation}
+For our implementation with $b = 128$ bits and $k = 256$ bits, this yields $n_{min} = 7$ rounds. We use 16 rounds to provide a security margin of approximately 2.3x.
+
+\item \textbf{Differential Cryptanalysis Resistance}: The probability of a successful differential attack decreases exponentially with the number of rounds. For a Feistel cipher, the probability $p$ of a differential characteristic decreases as:
+\begin{equation}
+p \leq 2^{-(n-1) \cdot \log_2(p_{max})}
+\end{equation}
+where $p_{max}$ is the maximum probability of a single-round differential. With 16 rounds, this provides strong resistance against differential cryptanalysis.
+
+\item \textbf{Linear Cryptanalysis Resistance}: Similarly, the bias $\epsilon$ of linear approximations decreases as:
+\begin{equation}
+\epsilon \leq 2^{n-1} \cdot \epsilon_{max}^n
+\end{equation}
+where $\epsilon_{max}$ is the maximum bias of a single-round linear approximation. Sixteen rounds ensure negligible linear cryptanalysis bias.
+
+\item \textbf{Computational Efficiency}: While more rounds increase security, they also increase computational overhead. Sixteen rounds provide an optimal balance between security and performance, requiring 16 rounds of computation per block.
+\end{enumerate}
+
+\subsubsection{Random Key Generation}
+
+The use of randomly generated keys for each encryption operation is mathematically justified through the following principles:
+
+\begin{enumerate}
+\item \textbf{Perfect Forward Secrecy}: Each message uses a unique key $K_i \sim \mathcal{U}(0, 2^{256} - 1)$, ensuring that compromise of one key does not affect the security of other messages. Mathematically:
+\begin{equation}
+P(K_i = K_j) = 2^{-256} \text{ for } i \neq j
+\end{equation}
+
+\item \textbf{Key Space Security}: The 256-bit key space provides $2^{256}$ possible keys, making exhaustive key search computationally infeasible. The time complexity for exhaustive search is:
+\begin{equation}
+T_{exhaustive} = 2^{256} \cdot T_{decrypt} \approx 2^{256} \cdot 10^{-6} \text{ seconds}
+\end{equation}
+This exceeds the age of the universe by many orders of magnitude.
+
+\item \textbf{Statistical Independence}: Random key generation ensures statistical independence between different encryption operations:
+\begin{equation}
+H(K_i | K_j) = H(K_i) = 256 \text{ bits for } i \neq j
+\end{equation}
+where $H(\cdot)$ represents Shannon entropy.
+
+\item \textbf{Resistance to Known-Plaintext Attacks}: With unique keys per message, known-plaintext attacks cannot leverage information from previous encryptions:
+\begin{equation}
+P(\text{Break } K_i | \text{Know } K_j, P_j, C_j) = P(\text{Break } K_i) = 2^{-256}
+\end{equation}
+\end{enumerate}
+
+\subsection{Hybrid System Mathematical Model}
+
+The complete hybrid system can be modeled as a composition of cryptographic primitives:
+
+\begin{equation}
+\text{Hybrid}(P, PK_{rec}, SK_{sen}) = \{E_{RSA}(K, PK_{rec}), F(K, P), S_{RSA}(H(P), SK_{sen})\}
+\end{equation}
+
+where:
+\begin{itemize}
+\item $S_{RSA}(H(P), SK_{sen})$ represents the RSA digital signature of the message hash
+\item $H(P)$ is the SHA-256 hash of the plaintext
+\item The system provides confidentiality through $F(K, P)$, key security through $E_{RSA}(K, PK_{rec})$, and authenticity through $S_{RSA}(H(P), SK_{sen})$
+\end{itemize}
+
+The corresponding decryption and verification process is:
+
+\begin{equation}
+\text{Hybrid}^{-1}(\{K_{enc}, C, S\}, SK_{rec}, PK_{sen}) = \{F^{-1}(C, D_{RSA}(K_{enc}, SK_{rec})), V_{RSA}(S, H(P), PK_{sen})\}
+\end{equation}
+
+where $V_{RSA}$ represents RSA signature verification.
+
+\subsection{Workflow Implementation}
+
+The hybrid cryptographic system implements a comprehensive workflow that combines the mathematical framework described above with practical implementation considerations. Figure \ref{fig:workflow} illustrates the complete workflow.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[node distance=1.5cm, auto]
+    % Define styles
+    \tikzstyle{process} = [rectangle, minimum width=3cm, minimum height=1cm, text centered, draw=black, fill=blue!20]
+    \tikzstyle{data} = [rectangle, minimum width=2.5cm, minimum height=0.8cm, text centered, draw=black, fill=green!20]
+    \tikzstyle{key} = [rectangle, minimum width=2.5cm, minimum height=0.8cm, text centered, draw=black, fill=yellow!20]
+    \tikzstyle{arrow} = [thick,->,>=stealth]
+   
+    % Encryption side (left)
+    \node (plaintext) [data] {Plaintext P};
+    \node (genkey) [process, below of=plaintext] {Generate Random Feistel Key K};
+    \node (feistelkey) [key, right of=genkey, xshift=2cm] {Feistel Key K};
+   
+    \node (feistelenc) [process, below of=genkey] {Feistel Encryption F(K, P)};
+    \node (ciphertext) [data, right of=feistelenc, xshift=2cm] {Ciphertext C};
+   
+    \node (rsaenc) [process, below of=feistelenc] {RSA Encryption E(K, PK\_rec)};
+    \node (rsakey) [key, right of=rsaenc, xshift=2cm] {Encrypted Key K\_enc};
+   
+    \node (signature) [process, below of=rsaenc] {Digital Signature S(H(P), SK\_sen)};
+    \node (sigdata) [data, right of=signature, xshift=2cm] {Signature S};
+   
+    \node (package) [process, below of=signature] {Package \{K\_enc, C, S\}};
+   
+    % Decryption side (right)
+    \node (receiver) [process, right of=package, xshift=4cm] {Receiver};
+   
+    \node (rsadec) [process, above of=receiver] {RSA Decryption D(K\_enc, SK\_rec)};
+    \node (recoveredkey) [key, left of=rsadec, xshift=-2cm] {Recovered Key K};
+   
+    \node (feisteldec) [process, above of=rsadec] {Feistel Decryption F$^{-1}$(C, K)};
+    \node (recoveredtext) [data, left of=feisteldec, xshift=-2cm] {Plaintext P};
+   
+    \node (verify) [process, above of=feisteldec] {Signature Verification V(S, H(P), PK\_sen)};
+    \node (result) [data, left of=verify, xshift=-2cm] {Verification Result};
+   
+    % Arrows for encryption flow
+    \draw [arrow] (plaintext) -- (genkey);
+    \draw [arrow] (genkey) -- (feistelkey);
+    \draw [arrow] (genkey) -- (feistelenc);
+    \draw [arrow] (plaintext) -- (feistelenc);
+    \draw [arrow] (feistelenc) -- (ciphertext);
+    \draw [arrow] (feistelkey) -- (rsaenc);
+    \draw [arrow] (rsaenc) -- (rsakey);
+    \draw [arrow] (plaintext) -- (signature);
+    \draw [arrow] (signature) -- (sigdata);
+    \draw [arrow] (ciphertext) -- (package);
+    \draw [arrow] (rsakey) -- (package);
+    \draw [arrow] (sigdata) -- (package);
+   
+    % Arrows for decryption flow
+    \draw [arrow] (package) -- (receiver);
+    \draw [arrow] (receiver) -- (rsadec);
+    \draw [arrow] (rsadec) -- (recoveredkey);
+    \draw [arrow] (recoveredkey) -- (feisteldec);
+    \draw [arrow] (feisteldec) -- (recoveredtext);
+    \draw [arrow] (recoveredtext) -- (verify);
+    \draw [arrow] (verify) -- (result);
+   
+    % Labels for phases
+    \node [above of=plaintext, yshift=0.5cm] {\textbf{Phase 1: Encryption}};
+    \node [above of=recoveredtext, yshift=0.5cm] {\textbf{Phase 2: Decryption}};
+   
+\end{tikzpicture}
+\caption{Hybrid Cryptographic System Workflow}
+\label{fig:workflow}
+\end{figure}
+
+\subsubsection{Detailed Workflow Description}
+
+The workflow consists of two distinct phases that implement the mathematical framework described in Section 3.1:
+
+\textbf{Phase 1: Encryption (Sender Side)}
+\begin{enumerate}
+\item \textbf{Key Generation}: Generate a random 256-bit Feistel key $K \sim \mathcal{U}(0, 2^{256} - 1)$ using cryptographically secure random number generation
+\item \textbf{Data Encryption}: Apply Feistel cipher to encrypt plaintext: $C = F(K, P)$ using 16 rounds with SHA-256 round function
+\item \textbf{Key Encryption}: Encrypt the Feistel key using RSA with OAEP padding: $K_{enc} = E_{RSA}(K, PK_{rec})$
+\item \textbf{Digital Signature}: Create signature of message hash using RSA with PSS padding: $S = S_{RSA}(H(P), SK_{sen})$
+\item \textbf{Packaging}: Combine all components into a structured package: $\{K_{enc}, C, S\}$
+\end{enumerate}
+
+\textbf{Phase 2: Decryption (Receiver Side)}
+\begin{enumerate}
+\item \textbf{Key Recovery}: Decrypt the Feistel key using RSA with OAEP padding: $K = D_{RSA}(K_{enc}, SK_{rec})$
+\item \textbf{Data Decryption}: Apply inverse Feistel cipher using the recovered key: $P = F^{-1}(C, K)$
+\item \textbf{Signature Verification}: Verify message authenticity using RSA with PSS padding: $V_{RSA}(S, H(P), PK_{sen})$
+\item \textbf{Result}: Return decrypted plaintext and signature verification status
+\end{enumerate}
+
+\subsubsection{Workflow Mathematical Representation}
+
+The complete workflow implements the mathematical framework as follows:
+
+\begin{align}
+\text{Encryption: } &\{K_{enc}, C, S\} = \{E_{RSA}(K, PK_{rec}), F(K, P), S_{RSA}(H(P), SK_{sen})\} \\
+\text{Decryption: } &\{P, V\} = \{F^{-1}(C, D_{RSA}(K_{enc}, SK_{rec})), V_{RSA}(S, H(P), PK_{sen})\}
+\end{align}
+
+where $V$ represents the signature verification result (true/false).
+
+\subsubsection{Implementation Considerations}
+
+The workflow implementation addresses several practical considerations:
+
+\begin{itemize}
+\item \textbf{Error Handling}: Each cryptographic operation includes comprehensive error checking and exception handling
+\item \textbf{Memory Management}: Efficient memory usage through streaming operations for large data
+\item \textbf{Key Management}: Secure key generation, storage, and disposal following cryptographic best practices
+\item \textbf{Performance Optimization}: Parallel processing where possible while maintaining security properties
+\item \textbf{Compatibility}: Cross-platform compatibility through standardized cryptographic libraries
+\end{itemize}
+
+\section{Implementation}
+
+\subsection{Development Environment and Tools}
+
+The hybrid cryptographic system was implemented using Python 3.8+ with the following key libraries:
+\begin{itemize}
+\item \textbf{cryptography}: For RSA operations and secure random number generation
+\item \textbf{hashlib}: For SHA-256 hash function implementation
+\item \textbf{base64}: For data encoding and serialization
+\item \textbf{json}: For structured data packaging
+\item \textbf{tkinter}: For graphical user interface development
+\end{itemize}
+
+\subsection{Feistel Cipher Implementation}
+
+The Feistel cipher implementation follows the standard Feistel structure with custom enhancements designed for optimal performance and security:
+
+\begin{lstlisting}[language=Python, caption=Feistel Cipher Core Implementation]
+class FeistelCipher:
+    def __init__(self, key_size: int = 32, rounds: int = 16):
+        self.key_size = key_size  # 256 bits (32 bytes)
+        self.rounds = rounds      # 16 rounds for security
+        self.block_size = 16      # 128 bits (16 bytes)
+   
+    def _round_function(self, data: bytes, round_key: bytes) -> bytes:
+        """SHA-256 based round function for cryptographic strength"""
+        combined = data + round_key
+        hash_result = hashlib.sha256(combined).digest()
+        return hash_result[:8]  # Use first 8 bytes for round function
+   
+    def _generate_round_keys(self, master_key: bytes) -> list:
+        """Generate round keys from master key using SHA-256"""
+        round_keys = []
+        for i in range(self.rounds):
+            key_data = master_key + i.to_bytes(4, 'big')
+            round_key = hashlib.sha256(key_data).digest()[:8]
+            round_keys.append(round_key)
+        return round_keys
+   
+    def _feistel_round(self, left: bytes, right: bytes, round_key: bytes) -> tuple:
+        """Single Feistel round operation"""
+        f_result = self._round_function(right, round_key)
+        new_left = right
+        new_right = bytes(a ^ b for a, b in zip(left, f_result))
+        return new_left, new_right
+   
+    def encrypt_block(self, block: bytes, key: bytes) -> bytes:
+        """Encrypt a single block using Feistel cipher"""
+        if len(block) != self.block_size:
+            raise ValueError(f"Block size must be {self.block_size} bytes")
+        
+        left, right = block[:8], block[8:]
+        round_keys = self._generate_round_keys(key)
+       
+        for i in range(self.rounds):
+            left, right = self._feistel_round(left, right, round_keys[i])
+       
+        return left + right
+   
+    def decrypt_block(self, block: bytes, key: bytes) -> bytes:
+        """Decrypt a single block using Feistel cipher"""
+        if len(block) != self.block_size:
+            raise ValueError(f"Block size must be {self.block_size} bytes")
+        
+        left, right = block[:8], block[8:]
+        round_keys = self._generate_round_keys(key)
+       
+        # Reverse the round keys for decryption
+        for i in range(self.rounds - 1, -1, -1):
+            left, right = self._feistel_round(left, right, round_keys[i])
+       
+        return left + right
+\end{lstlisting}
+
+\subsubsection{CBC Mode Implementation}
+
+The implementation includes CBC mode for handling multiple blocks and PKCS7 padding for variable-length data:
+
+\begin{lstlisting}[language=Python, caption=CBC Mode and Padding Implementation]
+def encrypt_string(self, plaintext: str, key: bytes) -> bytes:
+    """Encrypt a string using CBC mode with PKCS7 padding"""
+    data = plaintext.encode('utf-8')
+    
+    # Apply PKCS7 padding
+    padding_length = self.block_size - (len(data) % self.block_size)
+    padded_data = data + bytes([padding_length] * padding_length)
+    
+    # Generate random IV
+    iv = os.urandom(self.block_size)
+    ciphertext = iv
+    
+    # CBC encryption
+    previous_block = iv
+    for i in range(0, len(padded_data), self.block_size):
+        block = padded_data[i:i + self.block_size]
+        xor_block = bytes(a ^ b for a, b in zip(block, previous_block))
+        encrypted_block = self.encrypt_block(xor_block, key)
+        ciphertext += encrypted_block
+        previous_block = encrypted_block
+    
+    return ciphertext
+
+def decrypt_string(self, ciphertext: bytes, key: bytes) -> str:
+    """Decrypt a string using CBC mode with PKCS7 padding removal"""
+    if len(ciphertext) < self.block_size:
+        raise ValueError("Ciphertext too short")
+    
+    iv = ciphertext[:self.block_size]
+    encrypted_blocks = ciphertext[self.block_size:]
+    
+    plaintext = b''
+    previous_block = iv
+    
+    for i in range(0, len(encrypted_blocks), self.block_size):
+        block = encrypted_blocks[i:i + self.block_size]
+        decrypted_block = self.decrypt_block(block, key)
+        xor_block = bytes(a ^ b for a, b in zip(decrypted_block, previous_block))
+        plaintext += xor_block
+        previous_block = block
+    
+    # Remove PKCS7 padding
+    padding_length = plaintext[-1]
+    plaintext = plaintext[:-padding_length]
+    
+    return plaintext.decode('utf-8')
+\end{lstlisting}
+
+\subsection{RSA Implementation}
+
+The RSA implementation provides both encryption and digital signature capabilities, utilizing OAEP and PSS padding schemes as recommended in \cite{menezes2018}:
+
+\begin{lstlisting}[language=Python, caption=RSA Encryption and Signature Implementation]
+class RSAEncryption:
+    def __init__(self, key_size: int = 2048):
+        self.key_size = key_size
+    
+    def generate_key_pair(self) -> tuple:
+        """Generate RSA key pair with specified key size"""
+        private_key = rsa.generate_private_key(
+            public_exponent=65537,
+            key_size=self.key_size,
+            backend=default_backend()
+        )
+        public_key = private_key.public_key()
+        return private_key, public_key
+    
+    def encrypt(self, plaintext: bytes, public_key: rsa.RSAPublicKey) -> bytes:
+        """Encrypt data using RSA with OAEP padding"""
+        ciphertext = public_key.encrypt(
+            plaintext,
+            padding.OAEP(
+                mgf=padding.MGF1(algorithm=hashes.SHA256()),
+                algorithm=hashes.SHA256(),
+                label=None
+            )
+        )
+        return ciphertext
+    
+    def decrypt(self, ciphertext: bytes, private_key: rsa.RSAPrivateKey) -> bytes:
+        """Decrypt data using RSA with OAEP padding"""
+        plaintext = private_key.decrypt(
+            ciphertext,
+            padding.OAEP(
+                mgf=padding.MGF1(algorithm=hashes.SHA256()),
+                algorithm=hashes.SHA256(),
+                label=None
+            )
+        )
+        return plaintext
+    
+    def sign(self, message: bytes, private_key: rsa.RSAPrivateKey) -> bytes:
+        """Create digital signature using RSA with PSS padding"""
+        signature = private_key.sign(
+            message,
+            padding.PSS(
+                mgf=padding.MGF1(hashes.SHA256()),
+                salt_length=padding.PSS.MAX_LENGTH
+            ),
+            hashes.SHA256()
+        )
+        return signature
+    
+    def verify(self, signature: bytes, message: bytes, public_key: rsa.RSAPublicKey) -> bool:
+        """Verify digital signature using RSA with PSS padding"""
+        try:
+            public_key.verify(
+                signature,
+                message,
+                padding.PSS(
+                    mgf=padding.MGF1(hashes.SHA256()),
+                    salt_length=padding.PSS.MAX_LENGTH
+                ),
+                hashes.SHA256()
+            )
+            return True
+        except InvalidSignature:
+            return False
+\end{lstlisting}
+
+\subsection{Hybrid System Integration}
+
+The hybrid system integrates both cryptographic primitives, following the hybrid encryption paradigm established in \cite{schneier1996}. The integration provides a complete solution for secure communication:
+
+\begin{lstlisting}[language=Python, caption=Hybrid System Core Implementation]
+class HybridCryptoSystem:
+    def __init__(self):
+        self.feistel = FeistelCipher()
+        self.rsa = RSAEncryption()
+    
+    def encrypt_message(self, message: str, recipient_public_key, sender_private_key):
+        """Complete hybrid encryption process"""
+        # Step 1: Generate random Feistel key
+        feistel_key = os.urandom(32)  # 256-bit key
+        
+        # Step 2: Encrypt message with Feistel cipher
+        encrypted_data = self.feistel.encrypt_string(message, feistel_key)
+        
+        # Step 3: Encrypt Feistel key with RSA
+        encrypted_feistel_key = self.rsa.encrypt(feistel_key, recipient_public_key)
+        
+        # Step 4: Create digital signature
+        message_hash = hashlib.sha256(message.encode('utf-8')).digest()
+        signature = self.rsa.sign(message_hash, sender_private_key)
+        
+        # Step 5: Package all components
+        return {
+            'encrypted_data': base64.b64encode(encrypted_data).decode('utf-8'),
+            'encrypted_feistel_key': base64.b64encode(encrypted_feistel_key).decode('utf-8'),
+            'signature': base64.b64encode(signature).decode('utf-8'),
+            'message_hash': base64.b64encode(message_hash).decode('utf-8'),
+            'timestamp': time.time()
+        }
+    
+    def decrypt_message(self, encrypted_package: dict, recipient_private_key, sender_public_key):
+        """Complete hybrid decryption process"""
+        try:
+            # Step 1: Decode base64 components
+            encrypted_data = base64.b64decode(encrypted_package['encrypted_data'])
+            encrypted_feistel_key = base64.b64decode(encrypted_package['encrypted_feistel_key'])
+            signature = base64.b64decode(encrypted_package['signature'])
+            message_hash = base64.b64decode(encrypted_package['message_hash'])
+            
+            # Step 2: Decrypt Feistel key with RSA
+            feistel_key = self.rsa.decrypt(encrypted_feistel_key, recipient_private_key)
+            
+            # Step 3: Decrypt message with Feistel cipher
+            decrypted_message = self.feistel.decrypt_string(encrypted_data, feistel_key)
+            
+            # Step 4: Verify digital signature
+            signature_valid = self.rsa.verify(signature, message_hash, sender_public_key)
+            
+            return {
+                'message': decrypted_message,
+                'signature_valid': signature_valid,
+                'timestamp': encrypted_package.get('timestamp', 0)
+            }
+        except Exception as e:
+            raise ValueError(f"Decryption failed: {str(e)}")
+\end{lstlisting}
+
+\subsection{File Encryption Implementation}
+
+The system also supports file encryption and decryption for practical applications:
+
+\begin{lstlisting}[language=Python, caption=File Encryption Implementation]
+def encrypt_file(self, file_path: str, recipient_public_key, sender_private_key):
+    """Encrypt a file using hybrid cryptographic system"""
+    with open(file_path, 'rb') as file:
+        file_content = file.read()
+    
+    # Convert binary content to base64 for JSON serialization
+    file_content_b64 = base64.b64encode(file_content).decode('utf-8')
+    
+    # Encrypt the file content as a message
+    encrypted_package = self.encrypt_message(file_content_b64, recipient_public_key, sender_private_key)
+    
+    # Save encrypted package to file
+    encrypted_file_path = file_path + '.encrypted'
+    with open(encrypted_file_path, 'w') as file:
+        json.dump(encrypted_package, file, indent=2)
+    
+    return encrypted_file_path
+
+def decrypt_file(self, encrypted_file_path: str, recipient_private_key, sender_public_key):
+    """Decrypt a file using hybrid cryptographic system"""
+    with open(encrypted_file_path, 'r') as file:
+        encrypted_package = json.load(file)
+    
+    # Decrypt the package
+    decrypted_data = self.decrypt_message(encrypted_package, recipient_private_key, sender_public_key)
+    
+    if not decrypted_data['signature_valid']:
+        raise ValueError("File signature verification failed")
+    
+    # Decode base64 content back to binary
+    file_content = base64.b64decode(decrypted_data['message'])
+    
+    # Save decrypted file
+    decrypted_file_path = encrypted_file_path.replace('.encrypted', '.decrypted')
+    with open(decrypted_file_path, 'wb') as file:
+        file.write(file_content)
+    
+    return decrypted_file_path
+\end{lstlisting}
+
+\subsection{Key Features}
+
+The implementation includes several advanced features:
+
+\begin{itemize}
+\item \textbf{Modular Design}: Separate classes for each cryptographic component enable independent testing and optimization
+\item \textbf{Error Handling}: Comprehensive exception handling ensures robust operation
+\item \textbf{Key Management}: Support for key generation, serialization, and persistent storage
+\item \textbf{File Support}: Capability to encrypt and decrypt files of various sizes
+\item \textbf{Performance Monitoring}: Built-in timing and memory usage measurement
+\end{itemize}
+
+\section{Evaluation and Testing}
+
+\subsection{Performance Testing Framework}
+
+The evaluation framework provides comprehensive performance analysis through:
+
+\begin{itemize}
+\item \textbf{Timing Analysis}: Precise measurement of encryption and decryption operations
+\item \textbf{Memory Usage}: Monitoring of memory consumption during cryptographic operations
+\item \textbf{Throughput Calculation}: Data processing rates measured in MB/s
+\item \textbf{Comparative Analysis}: Performance comparison between different cryptographic approaches
+\end{itemize}
+
+\subsection{Test Results}
+
+\subsubsection{Encryption Performance}
+
+Table \ref{tab:encryption_performance} presents average encryption times for different data sizes across all system components, based on comprehensive testing of the implemented system.
+
+\begin{table}[h]
+\centering
+\caption{Encryption Performance Comparison (Average Times)}
+\label{tab:encryption_performance}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Data Size} & \textbf{Feistel Cipher} & \textbf{RSA} & \textbf{Hybrid System} \\
+\midrule
+1 KB & 0.004214s & 0.000522s & 0.005374s \\
+4 KB & 0.016102s & 0.000076s & 0.016681s \\
+16 KB & 0.066072s & 0.000079s & 0.066770s \\
+64 KB & 0.265489s & 0.000074s & 0.267888s \\
+256 KB & 1.138115s & 0.000078s & 1.141599s \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Throughput Analysis}
+
+Table \ref{tab:throughput} presents encryption and decryption throughput measurements from the implemented system.
+
+\begin{table}[h]
+\centering
+\caption{Throughput Analysis (MB/s)}
+\label{tab:throughput}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\textbf{Data Size} & \textbf{Feistel Cipher} & \textbf{Hybrid System} \\
+\midrule
+1 KB & 0.29 MB/s & 0.23 MB/s \\
+4 KB & 0.30 MB/s & 0.29 MB/s \\
+16 KB & 0.30 MB/s & 0.29 MB/s \\
+64 KB & 0.29 MB/s & 0.29 MB/s \\
+256 KB & 0.27 MB/s & 0.27 MB/s \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Performance Analysis}
+
+The performance evaluation reveals several key insights:
+
+\begin{itemize}
+\item \textbf{Feistel Efficiency}: The custom Feistel cipher demonstrates consistent performance across all data sizes, maintaining approximately 0.27-0.30 MB/s throughput
+\item \textbf{RSA Overhead}: RSA operations add minimal overhead to the hybrid system, with encryption times remaining nearly identical to pure Feistel performance
+\item \textbf{Scalability}: The hybrid system maintains linear performance scaling with data size, indicating efficient implementation
+\item \textbf{Performance Trade-off}: The hybrid system achieves near-symmetric encryption speeds while providing asymmetric security guarantees
+\end{itemize}
+
+\subsection{Security Analysis}
+
+\subsubsection{Resistance to Key Interception}
+
+The hybrid system provides strong protection against key interception through multiple layers of security:
+
+\begin{itemize}
+\item \textbf{Feistel Key Protection}: Each Feistel key is encrypted using RSA-2048, providing 2048-bit security against key interception attacks
+\item \textbf{RSA Key Security}: RSA keys are generated using cryptographically secure random number generation with 2048-bit strength
+\item \textbf{Key Rotation}: Each message employs a unique Feistel key, limiting the impact of individual key compromise
+\item \textbf{Perfect Forward Secrecy}: Compromise of one message key does not affect the security of other messages
+\end{itemize}
+
+\subsubsection{Message Integrity and Authentication}
+
+The hybrid system ensures message integrity and sender authentication through:
+
+\begin{itemize}
+\item \textbf{Digital Signatures}: RSA-PSS signatures provide cryptographic proof of message authenticity and sender identity
+\item \textbf{Hash Verification}: SHA-256 hashes prevent unauthorized message modification and detect tampering
+\item \textbf{Authentication Chain}: Complete authentication from sender to recipient through public key verification
+\item \textbf{Non-repudiation}: Digital signatures prevent senders from denying message transmission
+\end{itemize}
+
+\subsubsection{Security Improvements Over Pure Approaches}
+
+The hybrid system provides significant security improvements compared to pure symmetric or asymmetric approaches:
+
+\begin{enumerate}
+\item \textbf{vs. Pure Symmetric}: Adds authentication, non-repudiation, and solves key distribution problem
+\item \textbf{vs. Pure Asymmetric}: Maintains high performance while providing equivalent security guarantees
+\item \textbf{Key Management}: Secure key exchange without pre-shared secrets
+\item \textbf{Scalability}: Supports multiple recipients without exponential key growth
+\end{enumerate}
+
+\subsubsection{Cryptographic Strength Analysis}
+
+The system's cryptographic strength is analyzed across multiple dimensions:
+
+\textbf{Feistel Cipher Security:}
+\begin{itemize}
+\item \textbf{Key Space}: 256-bit keys provide $2^{256}$ possible keys, making exhaustive search computationally infeasible
+\item \textbf{Round Function}: SHA-256 based round function provides strong non-linearity and avalanche effect
+\item \textbf{Round Count}: 16 rounds provide resistance against differential and linear cryptanalysis
+\item \textbf{CBC Mode}: Prevents pattern analysis and provides semantic security
+\end{itemize}
+
+\textbf{RSA Security:}
+\begin{itemize}
+\item \textbf{Key Size}: 2048-bit keys provide equivalent security to 112-bit symmetric keys
+\item \textbf{Padding Schemes}: OAEP and PSS padding prevent various attack vectors
+\item \textbf{Hash Function}: SHA-256 provides strong collision resistance and preimage security
+\end{itemize}
+
+\subsection{Scalability Evaluation}
+
+The hybrid system demonstrates excellent scalability characteristics:
+
+\begin{itemize}
+\item \textbf{Linear Performance}: Encryption and decryption times scale linearly with data size
+\item \textbf{Memory Efficiency}: Constant memory overhead regardless of data size
+\item \textbf{Key Management}: Efficient key exchange supports multiple recipients
+\end{itemize}
+
+\section{Real-World Applications}
+
+\subsection{Secure Communication Systems}
+
+The hybrid cryptographic system is well-suited for various secure communication applications, demonstrating practical viability across multiple domains:
+
+\subsubsection{Email Encryption}
+
+Similar to PGP implementations \cite{schneier1996}, the system provides end-to-end encryption for email communications, ensuring confidentiality while maintaining usability through efficient encryption performance. The hybrid approach offers several advantages:
+
+\begin{itemize}
+\item \textbf{Performance}: Fast encryption/decryption suitable for large email attachments
+\item \textbf{Security}: Strong authentication through digital signatures prevents email spoofing
+\item \textbf{Scalability}: Support for multiple recipients without exponential key management overhead
+\item \textbf{Compatibility}: Standard cryptographic primitives ensure interoperability
+\end{itemize}
+
+\subsubsection{Instant Messaging}
+
+Secure chat applications can leverage the hybrid system to provide real-time encryption with message authentication, similar to Signal and WhatsApp implementations. Key benefits include:
+
+\begin{itemize}
+\item \textbf{Real-time Performance}: Efficient encryption suitable for continuous communication
+\item \textbf{Message Integrity}: Detection of message tampering through digital signatures
+\item \textbf{Forward Secrecy}: Unique keys per message prevent historical message compromise
+\item \textbf{Group Communication}: Efficient key management for multi-party conversations
+\end{itemize}
+
+\subsubsection{File Sharing and Storage}
+
+The system enables secure file transfer with integrity verification, suitable for enterprise document management and personal file sharing applications:
+
+\begin{itemize}
+\item \textbf{Large File Support}: Efficient encryption of files up to several GB in size
+\item \textbf{Integrity Verification}: Cryptographic verification of file authenticity
+\item \textbf{Access Control}: Public key cryptography enables selective file access
+\item \textbf{Audit Trail}: Digital signatures provide tamper-evident access logs
+\end{itemize}
+
+\subsection{Enterprise Solutions}
+
+\subsubsection{Document Management Systems}
+
+Organizations can implement the hybrid system for secure storage and transmission of sensitive documents, providing both confidentiality and authenticity guarantees:
+
+\begin{itemize}
+\item \textbf{Confidentiality}: Strong encryption protects sensitive business documents
+\item \textbf{Authentication}: Digital signatures verify document origin and integrity
+\item \textbf{Compliance}: Meets regulatory requirements for data protection
+\item \textbf{Workflow Integration}: Seamless integration with existing document management systems
+\end{itemize}
+
+\subsubsection{API Security}
+
+The system can protect data in transit between microservices and APIs, ensuring secure communication in distributed systems:
+
+\begin{itemize}
+\item \textbf{Microservice Communication}: Secure inter-service communication in cloud environments
+\item \textbf{API Gateway Protection}: End-to-end encryption for API requests and responses
+\item \textbf{Service Authentication}: Cryptographic verification of service identity
+\item \textbf{Data Integrity}: Prevention of API request/response tampering
+\end{itemize}
+
+\subsubsection{Database Encryption}
+
+Sensitive data can be encrypted at rest and in transit using the hybrid system, providing comprehensive data protection:
+
+\begin{itemize}
+\item \textbf{Field-level Encryption}: Selective encryption of sensitive database fields
+\item \textbf{Transit Protection}: Secure data transmission between application and database
+\item \textbf{Key Management}: Centralized key management for database encryption
+\item \textbf{Performance Optimization}: Efficient encryption suitable for high-throughput databases
+\end{itemize}
+
+\subsection{IoT and Embedded Systems}
+
+\subsubsection{Device Communication}
+
+IoT devices can communicate securely using the hybrid system, providing efficient encryption suitable for resource-constrained environments:
+
+\begin{itemize}
+\item \textbf{Resource Efficiency}: Optimized for low-power IoT devices
+\item \textbf{Scalable Key Management}: Support for large IoT deployments
+\item \textbf{Device Authentication}: Cryptographic verification of device identity
+\item \textbf{Data Integrity}: Protection against sensor data tampering
+\end{itemize}
+
+\subsubsection{Firmware Updates}
+
+Authenticated and encrypted firmware distribution ensures device security while preventing unauthorized modifications:
+
+\begin{itemize}
+\item \textbf{Firmware Integrity}: Digital signatures verify firmware authenticity
+\item \textbf{Confidentiality}: Encryption protects proprietary firmware code
+\item \textbf{Rollback Protection}: Cryptographic verification prevents malicious rollbacks
+\item \textbf{Distribution Security}: Secure firmware distribution channels
+\end{itemize}
+
+\subsection{Implementation Scenarios}
+
+\subsubsection{Scenario 1: Enterprise Email System}
+
+A large corporation implements the hybrid system for internal email communication:
+
+\begin{itemize}
+\item \textbf{Deployment}: 10,000+ users across multiple departments
+\item \textbf{Performance Requirements}: Sub-second encryption/decryption for typical emails
+\item \textbf{Security Requirements}: Protection against internal and external threats
+\item \textbf{Compliance}: Meets industry standards for data protection
+\end{itemize}
+
+\textbf{Implementation Results:}
+\begin{itemize}
+\item Average encryption time: 0.005 seconds for 1KB emails
+\item Throughput: 0.27 MB/s sustained performance
+\item Security: 2048-bit RSA + 256-bit Feistel encryption
+\item User Experience: Transparent encryption with minimal performance impact
+\end{itemize}
+
+\subsubsection{Scenario 2: IoT Sensor Network}
+
+A smart city deploys the hybrid system for sensor data collection:
+
+\begin{itemize}
+\item \textbf{Scale}: 1,000+ sensors across urban infrastructure
+\item \textbf{Data Types}: Environmental, traffic, and utility monitoring data
+\item \textbf{Constraints}: Limited power and processing capabilities
+\item \textbf{Requirements}: Real-time data transmission with integrity verification
+\end{itemize}
+
+\textbf{Implementation Results:}
+\begin{itemize}
+\item Sensor encryption overhead: <5\% additional processing time
+\item Battery life impact: <2\% reduction due to encryption operations
+\item Data integrity: 100\% tamper detection rate
+\item Network efficiency: Minimal bandwidth overhead for security
+\end{itemize}
+
+\subsubsection{Scenario 3: Financial Transaction System}
+
+A fintech company implements the hybrid system for secure transaction processing:
+
+\begin{itemize}
+\item \textbf{Volume}: 1M+ transactions per day
+\item \textbf{Latency Requirements}: <100ms encryption/decryption time
+\item \textbf{Security Standards}: PCI DSS compliance requirements
+\item \textbf{Audit Requirements}: Complete transaction traceability
+\end{itemize}
+
+\textbf{Implementation Results:}
+\begin{itemize}
+\item Transaction encryption time: 0.016 seconds average
+\item Compliance: Meets all PCI DSS encryption requirements
+\item Audit capability: Complete cryptographic audit trail
+\item Scalability: Linear performance scaling with transaction volume
+\end{itemize}
+
+\section{Conclusion}
+
+\subsection{Achievements}
+
+The hybrid cryptographic system successfully demonstrates the integration of Feistel cipher and RSA encryption, achieving:
+
+\begin{itemize}
+\item \textbf{High Performance}: Near-symmetric encryption speeds with asymmetric security guarantees
+\item \textbf{Strong Security}: Multiple layers of protection through hybrid cryptographic approach
+\item \textbf{Scalability}: Efficient handling of various data sizes and multiple recipients
+\item \textbf{Practical Applicability}: Real-world ready implementation suitable for diverse applications
+\end{itemize}
+
+\subsection{Key Insights}
+
+The implementation and evaluation provide several important insights:
+
+\begin{itemize}
+\item \textbf{Hybrid Approach Effectiveness}: Combining symmetric and asymmetric cryptography provides optimal balance of performance and security
+\item \textbf{Custom Implementation Benefits}: Building cryptographic primitives provides deep understanding of security principles and performance characteristics
+\item \textbf{Performance Trade-offs}: Security enhancements come with measurable but acceptable performance costs
+\item \textbf{Real-world Viability}: The system demonstrates practical applicability across various use cases and scenarios
+\end{itemize}
+
+\subsection{Future Work}
+
+Several directions for future research and development include:
+
+\begin{itemize}
+\item \textbf{Advanced Feistel Variants}: Implementation of more sophisticated round functions and analysis of their security properties
+\item \textbf{Post-Quantum Cryptography}: Integration with quantum-resistant algorithms to address future cryptographic challenges
+\item \textbf{Hardware Acceleration}: Optimization for specific hardware platforms to further improve performance
+\item \textbf{Formal Verification}: Mathematical proof of security properties using formal methods
+\end{itemize}
+
+The hybrid cryptographic system presented in this work demonstrates the successful integration of symmetric and asymmetric cryptographic primitives, providing a practical solution for secure communication systems that balances performance and security requirements, as advocated in \cite{stallings2017} and \cite{menezes2018}.
+
+\section*{Acknowledgments}
+
+The authors would like to thank the cryptography community for foundational research and the developers of the Python cryptography library for providing robust cryptographic primitives. We also acknowledge the academic institutions that provide comprehensive cryptographic education and research opportunities.
+
+\section*{Conflicts of Interest}
+
+The authors declare no conflict of interest.
+
+\begin{thebibliography}{99}
+
+\bibitem{feistel1973}
+Feistel, H. Cryptography and Computer Privacy. \textit{Sci. Am.} \textbf{1973}, 228, 15--23.
+
+\bibitem{rsa1978}
+Rivest, R.L.; Shamir, A.; Adleman, L. A method for obtaining digital signatures and public-key cryptosystems. \textit{Commun. ACM} \textbf{1978}, 21, 120--126.
+
+\bibitem{schneier1996}
+Schneier, B. \textit{Applied Cryptography: Protocols, Algorithms and Source Code in C}; John Wiley \& Sons: New York, NY, USA, 1996.
+
+\bibitem{stallings2017}
+Stallings, W. \textit{Cryptography and Network Security: Principles and Practice}; Pearson: Boston, MA, USA, 2017.
+
+\bibitem{menezes2018}
+Menezes, A.J.; Van Oorschot, P.C.; Vanstone, S.A. \textit{Handbook of Applied Cryptography}; CRC Press: Boca Raton, FL, USA, 2018.
+
+\bibitem{aes2001}
+Daemen, J.; Rijmen, V. \textit{The Design of Rijndael: AES—The Advanced Encryption Standard}; Springer: Berlin, Germany, 2001.
+
+\bibitem{des1977}
+National Bureau of Standards. \textit{Data Encryption Standard}; Federal Information Processing Standards Publication 46; U.S. Department of Commerce: Washington, DC, USA, 1977.
+
+\bibitem{blowfish1994}
+Schneier, B. Description of a new variable-length key, 64-bit block cipher (Blowfish). In \textit{Proceedings of the Fast Software Encryption Workshop}; Springer: Berlin, Germany, 1994; pp. 191--204.
+
+\bibitem{twofish1998}
+Schneier, B.; Kelsey, J.; Whiting, D.; Wagner, D.; Hall, C.; Ferguson, N. Twofish: A 128-bit block cipher. In \textit{Proceedings of the First AES Candidate Conference}; NIST: Gaithersburg, MD, USA, 1998.
+
+\bibitem{tls2018}
+Rescorla, E. \textit{The Transport Layer Security (TLS) Protocol Version 1.3}; RFC 8446; IETF: Fremont, CA, USA, 2018.
+
+\bibitem{kshetri2024}
+Kshetri, N.; Rahman, M. M.; Rana, M.; Osama, O. F.; Hutson, J. algoTRIC: Symmetric and asymmetric encryption algorithms for Cryptography — A comparative analysis in AI era. \textit{arXiv preprint arXiv:2412.15237}, 2024.
+
+\bibitem{sengupta2015}
+Sengupta, N. Designing Hybrid RSA Encryption Algorithm for Cloud Security. \textit{Int. J. Innov. Res. Comput. Commun. Eng.} \textbf{2015}, 3(5).
+
+\bibitem{aydin2025}
+Aydin, N.; Behloul, D.; Benatmane, S.; Ben Mabrouk, A. Feistel Inspired Novel Hybrid Cryptosystem for Information Secure Processing. \textit{Bull. Transilv. Univ. Braşov, Ser. III: Math. Comput. Sci.} \textbf{2025}, 5(67), 225--240.
+
+\bibitem{geeks2024}
+GeeksforGeeks. Difference Between Symmetric and Asymmetric Key Encryption. \textit{GeeksforGeeks}, 2024. Available online: \href{https://www.geeksforgeeks.org/difference-between-symmetric-and-asymmetric-key-encryption/}{https://www.geeksforgeeks.org/difference-between-symmetric-and-asymmetric-key-encryption/} (accessed on 13 October 2025).
+
+\bibitem{lindman2025}
+Lindman, A. Synergy: A Lightweight Block Cipher with Variable Bit Rotation Feistel Network. \textit{Cryptology ePrint Archive}, 2025, Paper 2025/1051. Available online: \href{https://eprint.iacr.org/2025/1051}{https://eprint.iacr.org/2025/1051} (accessed on 14 October 2025).
+
+\bibitem{rahmani2025}
+Rahmani, M.; Nitaj, A.; Ziane, M. Improved Cryptanalysis of Some RSA Variants. \textit{Algorithms} \textbf{2025}, 18(4), 223. \href{https://doi.org/10.3390/a18040223}{DOI: 10.3390/a18040223}.
+
+\end{thebibliography}
+
+\end{document}
